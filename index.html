@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Crunch Gourmet - Product Gallery</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&amp;family=Source+Sans+3:wght@400&amp;family=Archivo+Narrow:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-container": "#693300",
+                        "secondary-container": "#fe933c",
+                        "secondary-fixed": "#ffdcc6",
+                        "primary": "#b61524",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#e8c404",
+                        "surface-bright": "#fcf9f8",
+                        "on-surface": "#1b1c1c",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#ffb3ae",
+                        "surface-container-low": "#f6f3f2",
+                        "on-secondary-fixed-variant": "#713700",
+                        "on-primary-fixed-variant": "#930016",
+                        "secondary": "#944a00",
+                        "on-secondary-fixed": "#301400",
+                        "on-tertiary-fixed": "#221b00",
+                        "surface-variant": "#e5e2e1",
+                        "tertiary-fixed": "#ffe16a",
+                        "on-secondary": "#ffffff",
+                        "tertiary": "#6f5d00",
+                        "surface-tint": "#ba1826",
+                        "inverse-surface": "#303030",
+                        "inverse-on-surface": "#f3f0ef",
+                        "on-error": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "surface-container": "#f0eded",
+                        "surface-container-highest": "#e5e2e1",
+                        "on-tertiary-fixed-variant": "#544600",
+                        "secondary-fixed-dim": "#ffb784",
+                        "surface": "#fcf9f8",
+                        "on-primary-container": "#fffbff",
+                        "surface-container-high": "#eae7e7",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed": "#410005",
+                        "primary-fixed": "#ffdad7",
+                        "surface-dim": "#dcd9d9",
+                        "outline": "#8f6f6d",
+                        "tertiary-container": "#c9a900",
+                        "error": "#ba1a1a",
+                        "on-surface-variant": "#5b403e",
+                        "outline-variant": "#e4bebb",
+                        "on-background": "#1b1c1c",
+                        "surface-container-lowest": "#ffffff",
+                        "background": "#fcf9f8",
+                        "primary-container": "#da3339",
+                        "on-tertiary-container": "#4c3f00",
+                        "primary-fixed-dim": "#ffb3ae"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "xl": "80px",
+                        "lg": "48px",
+                        "sm": "12px",
+                        "base": "8px",
+                        "xs": "4px",
+                        "md": "24px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["\"Source Sans 3\""],
+                        "body-md": ["\"Source Sans 3\""],
+                        "headline-md": ["Montserrat"],
+                        "display-lg": ["Montserrat"],
+                        "headline-lg": ["Montserrat"],
+                        "label-caps": ["Archivo Narrow"],
+                        "display-lg-mobile": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "700" }],
+                        "display-lg": ["64px", { "lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "900" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "800" }],
+                        "label-caps": ["14px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "display-lg-mobile": ["40px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "900" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        /* Custom Shadows */
+        .shadow-ambient-low {
+            box-shadow: 0 4px 16px rgba(27, 28, 28, 0.05);
+        }
+        .shadow-ambient-high {
+            box-shadow: 0 16px 32px rgba(182, 21, 36, 0.1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md overflow-x-hidden pt-16 md:pt-20 pb-24 md:pb-0">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface shadow-sm flex justify-between items-center px-gutter h-16 w-full hidden md:flex">
+<button aria-label="Menu" class="text-primary hover:opacity-80 transition-opacity active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined text-[24px]">menu</span>
+</button>
+<h1 class="font-display-lg-mobile text-display-lg-mobile text-primary uppercase tracking-tighter">CRUNCH GOURMET</h1>
+<button aria-label="Cart" class="text-primary hover:opacity-80 transition-opacity active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined text-[24px]">shopping_cart</span>
+</button>
+</header>
+<!-- Mobile Header Fallback (Since nav shell is responsive) -->
+<header class="fixed top-0 w-full z-50 bg-surface shadow-sm flex justify-between items-center px-4 h-16 w-full md:hidden">
+<button aria-label="Menu" class="text-primary hover:opacity-80 transition-opacity active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined text-[24px]">menu</span>
+</button>
+<h1 class="font-headline-md text-headline-md text-primary uppercase tracking-tighter text-center leading-none">CRUNCH<br/>GOURMET</h1>
+<button aria-label="Cart" class="text-primary hover:opacity-80 transition-opacity active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined text-[24px]">shopping_cart</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-[container-max] mx-auto px-4 md:px-[40px] lg:px-[80px] py-lg md:py-xl">
+<!-- Page Header -->
+<div class="mb-lg text-center md:text-left">
+<h2 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-surface mb-sm">Shop All Flavors</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Discover our artisanal collection of bold, high-contrast flavors crafted for the ultimate crunch experience.</p>
+</div>
+<!-- Product Gallery Grid -->
+<div class="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 md:gap-gutter">
+<!-- Product Card 1 -->
+<article class="bg-surface-container-lowest rounded-[24px] shadow-ambient-low overflow-hidden group hover:shadow-ambient-high transition-shadow duration-300 relative flex flex-col h-full border border-surface-variant/50">
+<div class="h-48 md:h-64 bg-surface-container-low w-full relative overflow-hidden flex items-center justify-center p-4">
+<!-- Placeholder for image -->
+<div class="absolute inset-0 bg-gradient-to-br from-surface-container to-surface-variant opacity-50"></div>
+<img class="object-cover w-full h-full absolute inset-0 z-10 transition-transform duration-500 group-hover:scale-105" data-alt="A highly detailed, studio lit photograph of a premium, matte black chip bag with vibrant sunset orange accents. The bag is positioned slightly off-center on a pristine white surface with a subtle, soft grey drop shadow. Crisp, gourmet potato chips are scattered artfully around the base. The lighting is high-contrast, emphasizing the premium quality and bold flavors of the Crunch Gourmet brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEr8WkUAjfpKx79SpItbUJKUyjRkvewpaORh6TKBSvwgT-WPabjqOtoVi59-_6H2qTgvn0lyBVCCXR8fGEngCQlgxrPFmlB0RX_YRyL63-xX1kZZe-IiOZ50p-KI2TCxuSHPT-0-VGxWldoy7MCJ9L2HNEkZFyGEX0UFwyGru2A8QPvmTM-cEQe-8xOdrISSgyggazhpgXyOhUllkXcImr4kxDuXym3rTg1iIzaBP0yDH26ovjqo18Jw"/>
+<!-- Flavor Tag -->
+<div class="absolute top-sm left-sm z-20 bg-tertiary-fixed text-on-tertiary-fixed font-label-caps text-label-caps px-3 py-1 rounded-full uppercase">
+                        Spicy
+                    </div>
+</div>
+<div class="p-4 md:p-md flex flex-col flex-grow bg-surface-container-lowest relative z-20">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs md:mb-sm line-clamp-2">Habanero Honey</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md flex-grow">Sweet heat crunch.</p>
+<div class="flex items-center justify-between mt-auto pt-2">
+<span class="font-headline-lg text-headline-lg text-primary">$6.99</span>
+<button class="bg-primary text-on-primary w-12 h-12 rounded-full flex items-center justify-center hover:bg-surface-tint hover:scale-105 active:scale-95 transition-all duration-200 shadow-md">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Product Card 2 -->
+<article class="bg-surface-container-lowest rounded-[24px] shadow-ambient-low overflow-hidden group hover:shadow-ambient-high transition-shadow duration-300 relative flex flex-col h-full border border-surface-variant/50">
+<div class="h-48 md:h-64 bg-surface-container-low w-full relative overflow-hidden flex items-center justify-center p-4">
+<div class="absolute inset-0 bg-gradient-to-br from-surface-container to-surface-variant opacity-50"></div>
+<img class="object-cover w-full h-full absolute inset-0 z-10 transition-transform duration-500 group-hover:scale-105" data-alt="A highly detailed, studio lit photograph of a premium, matte white chip bag with elegant charcoal and gold accents. The bag is positioned cleanly on a pristine white surface with a subtle, soft drop shadow. Whole black truffles and flakes of sea salt are artfully arranged near the bag. The lighting is bright and high-contrast, emphasizing the premium, artisanal quality of the Crunch Gourmet brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQZEnGk5w0V5lnY4Lq_5Siezq50H1ou4babnyJr-BQ4Dgklc53U13Pw6kUjIpjA8OUSG8VIHcliUA_a1VoNiEN-otR_cibRx6dZkdE_3lK5vViGMVWmADVIp5r6JDLTD1al-ORZ8nJIyyqLmmk5V36aD8MCONcEiyNdi8-h1Lcb5-Tbt7N3Za_TRDRHfRPGKCAw-8mMJRhgoKbCPCzrrwe8Gq_LfCVsGyNqpt5rgGBLxxtlUTR7558lA"/>
+<!-- Flavor Tag -->
+<div class="absolute top-sm left-sm z-20 bg-surface-container-high text-on-surface font-label-caps text-label-caps px-3 py-1 rounded-full uppercase border border-outline-variant">
+                        Savory
+                    </div>
+</div>
+<div class="p-4 md:p-md flex flex-col flex-grow bg-surface-container-lowest relative z-20">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs md:mb-sm line-clamp-2">Truffle Sea Salt</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md flex-grow">Earthy &amp; refined.</p>
+<div class="flex items-center justify-between mt-auto pt-2">
+<span class="font-headline-lg text-headline-lg text-primary">$8.99</span>
+<button class="bg-primary text-on-primary w-12 h-12 rounded-full flex items-center justify-center hover:bg-surface-tint hover:scale-105 active:scale-95 transition-all duration-200 shadow-md">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Product Card 3 -->
+<article class="bg-surface-container-lowest rounded-[24px] shadow-ambient-low overflow-hidden group hover:shadow-ambient-high transition-shadow duration-300 relative flex flex-col h-full border border-surface-variant/50">
+<div class="h-48 md:h-64 bg-surface-container-low w-full relative overflow-hidden flex items-center justify-center p-4">
+<div class="absolute inset-0 bg-gradient-to-br from-surface-container to-surface-variant opacity-50"></div>
+<img class="object-cover w-full h-full absolute inset-0 z-10 transition-transform duration-500 group-hover:scale-105" data-alt="A highly detailed, studio lit photograph of a premium, vibrant green chip bag with bold white typography. The bag is showcased on a pristine white surface with a subtle, soft drop shadow. Fresh dill sprigs and sliced pickles are scattered dynamically around the base. The lighting is bright, high-key, and high-contrast, emphasizing the fresh and tangy flavors of the Crunch Gourmet brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcsO_M38LQR3X-8U0ia_pBriQlxIgMrQTpxuf19XjNHGVBFVLpn3-MBiGtmPCJOwGDMt_K0kyoxqFUxQ421lxzwzs5jKQgOzwMPc1JF2106hWaS121_kbJPaK9SHuPxgo5XQQwlF0JhDcjTMIuqckebTUWWIuSxKZQMBYEqHx2amMoFzh-9ISq_QeMZDPnIju1WfT21TPc75PPq3_Mady4X2WKAyV-LTmRIhg_BGSfKDE9PRO-gHlqaA"/>
+<!-- Flavor Tag -->
+<div class="absolute top-sm left-sm z-20 bg-surface-container-high text-on-surface font-label-caps text-label-caps px-3 py-1 rounded-full uppercase border border-outline-variant">
+                        Tangy
+                    </div>
+</div>
+<div class="p-4 md:p-md flex flex-col flex-grow bg-surface-container-lowest relative z-20">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs md:mb-sm line-clamp-2">Dill Pickle</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md flex-grow">Zesty &amp; crisp.</p>
+<div class="flex items-center justify-between mt-auto pt-2">
+<span class="font-headline-lg text-headline-lg text-primary">$5.99</span>
+<button class="bg-primary text-on-primary w-12 h-12 rounded-full flex items-center justify-center hover:bg-surface-tint hover:scale-105 active:scale-95 transition-all duration-200 shadow-md">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Product Card 4 -->
+<article class="bg-surface-container-lowest rounded-[24px] shadow-ambient-low overflow-hidden group hover:shadow-ambient-high transition-shadow duration-300 relative flex flex-col h-full border border-surface-variant/50">
+<div class="h-48 md:h-64 bg-surface-container-low w-full relative overflow-hidden flex items-center justify-center p-4">
+<div class="absolute inset-0 bg-gradient-to-br from-surface-container to-surface-variant opacity-50"></div>
+<img class="object-cover w-full h-full absolute inset-0 z-10 transition-transform duration-500 group-hover:scale-105" data-alt="A highly detailed, studio lit photograph of a premium, deep red chip bag with bold white typography. The bag is showcased on a pristine white surface with a subtle, soft drop shadow. Smoked paprika and mesquite wood chips are scattered dynamically around the base. The lighting is bright, high-key, and high-contrast, emphasizing the rich and smoky flavors of the Crunch Gourmet brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaljH1BBG2xvRsUqs0ofwverjIMqX8wCOsezwp9F42Duji2XSqcDH1u9TnlbEHZHSzeBNtEXgao2lnhoEIwBcKnFnKxY7ySfNg8BNGJZnPuO2CSCuItQxfpiJZDnFvz31mgcF1NNp-wWeg0CFizpZiJ1IFthWfR5dTHucfP0NPMDYOzEC0HVlK7g5dPDxALuuhhAD2jfh3CBH-3Py-6m8vRurYWPeW8XPrArbG3NSPF9SIaKGKusG2jA"/>
+<!-- Flavor Tag -->
+<div class="absolute top-sm left-sm z-20 bg-tertiary-fixed text-on-tertiary-fixed font-label-caps text-label-caps px-3 py-1 rounded-full uppercase">
+                        Smoky
+                    </div>
+</div>
+<div class="p-4 md:p-md flex flex-col flex-grow bg-surface-container-lowest relative z-20">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs md:mb-sm line-clamp-2">Smoked Paprika</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md flex-grow">Deep &amp; rich.</p>
+<div class="flex items-center justify-between mt-auto pt-2">
+<span class="font-headline-lg text-headline-lg text-primary">$6.49</span>
+<button class="bg-primary text-on-primary w-12 h-12 rounded-full flex items-center justify-center hover:bg-surface-tint hover:scale-105 active:scale-95 transition-all duration-200 shadow-md">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+</article>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center h-20 px-4 pb-2 z-50 bg-surface shadow-[0_-4px_16px_rgba(182,21,36,0.1)] rounded-t-xl md:hidden">
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1 hover:text-primary active:scale-90 transition-all" href="#">
+<span class="material-symbols-outlined text-[24px]">storefront</span>
+<span class="font-label-caps text-label-caps mt-1">Shop</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary active:scale-90 transition-all" href="#">
+<span class="material-symbols-outlined text-[24px]">local_fire_department</span>
+<span class="font-label-caps text-label-caps mt-1">Offers</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary active:scale-90 transition-all" href="#">
+<span class="material-symbols-outlined text-[24px]">auto_awesome</span>
+<span class="font-label-caps text-label-caps mt-1">Story</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary active:scale-90 transition-all" href="#">
+<span class="material-symbols-outlined text-[24px]">person</span>
+<span class="font-label-caps text-label-caps mt-1">Account</span>
+</a>
+</nav>
+</body></html>
